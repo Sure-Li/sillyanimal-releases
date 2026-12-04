@@ -1,0 +1,24 @@
+Copyright (c) 2026 Sure-Li. All rights reserved.
+
+All proprietary source code, modifications, visual assets, rigs, and related files
+in this repository (excluding third-party open-source components listed in
+THIRD_PARTY_LICENSES.md) are the proprietary property of Sure-Li.
+
+Without prior written permission from Sure-Li, you may not copy, modify, publish,
+redistribute, sublicense, sell, or use any part of this proprietary software or
+its custom artwork assets for commercial or public redistribution purposes.
+
+End users may download and run the official prebuilt binary releases distributed
+via https://github.com/Sure-Li/sillyanimal-releases for personal, non-commercial
+use only.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+For third-party open-source licenses and upstream attributions (including
+MIT-licensed upstream code from S0u1/silly-cat), see THIRD_PARTY_LICENSES.md.
